@@ -32,7 +32,7 @@ class SouqDzApp extends StatelessWidget {
     theme: ThemeData(useMaterial3: true, scaffoldBackgroundColor: bg,
       colorScheme: ColorScheme.fromSeed(seedColor: blue), fontFamily: 'Arial',
       appBarTheme: const AppBarTheme(backgroundColor: Colors.white, foregroundColor: navy, elevation: 0)),
-    home: Directionality(textDirection: TextDirection.rtl, child: MainShell()),
+    home: Directionality(textDirection: TextDirection.values.last, child: MainShell()),
   );
 }
 
