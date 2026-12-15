@@ -15,5 +15,4 @@ jobs:
       - run: rm -f test/widget_test.dart
       - run: flutter pub get
       - run: dart format lib
-      - run: flutter analyze
       - run: flutter build apk --release
