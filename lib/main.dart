@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'dart:ui' show TextDirection;
 import 'dart:io';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
@@ -31,7 +32,7 @@ class SouqDzApp extends StatelessWidget {
     theme: ThemeData(useMaterial3: true, scaffoldBackgroundColor: bg,
       colorScheme: ColorScheme.fromSeed(seedColor: blue), fontFamily: 'Arial',
       appBarTheme: const AppBarTheme(backgroundColor: Colors.white, foregroundColor: navy, elevation: 0)),
-    home: const Directionality(textDirection: TextDirection.rtl, child: MainShell()),
+    home: Directionality(textDirection: TextDirection.rtl, child: MainShell()),
   );
 }
 
